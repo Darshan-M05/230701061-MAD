@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LAB 1</string>
+    <string name="subtitle">Build First Android App</string>
+    <string name="input1_hint">Enter first text</string>
+    <string name="input2_hint">Enter second text</string>
+    <string name="check_button">Check Match</string>
+    <string name="correct">Correct</string>
+    <string name="incorrect">Incorrect</string>
+</resources>

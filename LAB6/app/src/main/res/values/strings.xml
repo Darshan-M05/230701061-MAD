@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">LAB 6</string>
+    <string name="app_subtitle">App Architecture - Persistence</string>
+    
+    <!-- Main Screen -->
+    <string name="main_title">Persistence Demo</string>
+    <string name="main_description">This app demonstrates different persistence methods in Android architecture</string>
+    
+    <!-- SharedPreferences -->
+    <string name="shared_prefs_title">SharedPreferences</string>
+    <string name="user_name_hint">Enter your name</string>
+    <string name="save_name">Save Name</string>
+    <string name="clear_name">Clear Name</string>
+    <string name="saved_name_format">Saved Name: %s</string>
+    
+    <!-- Internal Storage -->
+    <string name="internal_storage_title">Internal Storage</string>
+    <string name="note_hint">Enter a note</string>
+    <string name="save_note">Save Note</string>
+    <string name="load_note">Load Note</string>
+    <string name="delete_note">Delete Note</string>
+    <string name="saved_note_format">Saved: %s</string>
+    <string name="note_saved">Note saved successfully!</string>
+    <string name="note_loaded">Note loaded successfully!</string>
+    <string name="note_deleted">Note deleted successfully!</string>
+    <string name="note_error">Error: %s</string>
+    
+    <!-- Room Database -->
+    <string name="room_title">Room Database</string>
+    <string name="task_title_hint">Task title</string>
+    <string name="task_description_hint">Task description</string>
+    <string name="add_task">Add Task</string>
+    <string name="delete_task">Delete</string>
+    <string name="no_tasks">No tasks yet. Add one above!</string>
+    
+    <!-- Architecture Info -->
+    <string name="architecture_title">Architecture Components</string>
+    <string name="shared_prefs_desc">SharedPreferences: Simple key-value pairs for primitive data</string>
+    <string name="internal_storage_desc">Internal Storage: Files stored in app\'s private directory</string>
+    <string name="room_desc">Room Database: Structured data storage with SQLite</string>
+</resources>
